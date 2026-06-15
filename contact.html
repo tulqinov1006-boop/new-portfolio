@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Me</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f6f9;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 500px;
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    h3 {
+        text-align: center;
+        color: #1f4037;
+        margin-bottom: 20px;
+    }
+
+    a {
+        text-decoration: none;
+        color: #1f4037;
+        font-weight: bold;
+    }
+
+    .back {
+        margin-bottom: 15px;
+        display: block;
+    }
+
+    .fail {
+        margin-bottom: 15px;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: bold;
+    }
+
+    input, textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        outline: none;
+        transition: 0.3s;
+    }
+
+    input:focus, textarea:focus {
+        border-color: #1f4037;
+        box-shadow: 0 0 5px rgba(31,64,55,0.3);
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        border: none;
+        background: #1f4037;
+        color: white;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #99f2c8;
+        color: #1f4037;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <a class="back" href="./mening birinchi to`liq ishim.html">← Back to Portfolio</a>
+
+    <h3>Contact Me</h3>
+
+    <form action="contact.html" method="get">
+
+        <div class="fail">
+            <label>First Name</label>
+            <input type="text" name="firstname" required>
+        </div>
+
+        <div class="fail">
+            <label>Last Name</label>
+            <input type="text" name="lastname" required>
+        </div>
+
+        <div class="fail">
+            <label>Email</label>
+            <input type="email" name="email" required>
+        </div>
+
+        <div class="fail">
+            <label>Message</label>
+            <textarea name="message" rows="6" required></textarea>
+        </div>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
